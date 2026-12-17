@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Alignment page · "Why I went back to paper" · v1</title>
+<style>
+:root{
+  color-scheme: light dark;
+  --bg:#f8f9fc; --card:#ffffff; --card2:#eef2f8; --ink:#1f1f1f; --ink2:#444746; --muted:#5e5e5e;
+  --line:#dde3ea; --blue-bg:#e8f0fe; --blue-ink:#0842a0;
+  --hi:#c4eed0; --hi-ink:#0f5223; --mid:#fdefc3; --mid-ink:#6a4a00; --lo:#fbdad6; --lo-ink:#8c1d18;
+  --btn:#ffffff; --btn-on:#0b57d0; --btn-on-ink:#ffffff; --field:#ffffff; --accent:#0b57d0; --sketch:#c7d2e0;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#131314; --card:#1e1f20; --card2:#28292a; --ink:#e3e3e3; --ink2:#c4c7c5; --muted:#a8abae;
+    --line:#3c4043; --blue-bg:#1f2a3d; --blue-ink:#c2d7fb;
+    --hi:#1f3a29; --hi-ink:#a6e3b8; --mid:#3d3420; --mid-ink:#f2d98a; --lo:#43221f; --lo-ink:#f5b8b1;
+    --btn:#28292a; --btn-on:#a8c7fa; --btn-on-ink:#062e6f; --field:#131314; --accent:#a8c7fa; --sketch:#4a4f57;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Google Sans Text","Google Sans",-apple-system,"Segoe UI",system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 20px 140px}
+h1{font-size:26px;line-height:1.3;margin:0 0 6px;font-weight:500}
+.sub{color:var(--muted);margin:0 0 28px;font-size:14px}
+h2{font-size:19px;font-weight:500;margin:40px 0 12px}
+.card,.item{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:10px 0}
+.facts{background:var(--card2);border:none}
+.facts ul,.item ul{margin:0;padding-left:20px}
+.facts li,.item li{margin:4px 0}
+.src{color:var(--muted);font-size:13.5px;border-left:3px solid var(--line);padding-left:10px;margin-bottom:8px;white-space:pre-wrap}
+.conf{display:inline-block;font-size:12px;padding:1px 9px;border-radius:999px;margin-left:6px;vertical-align:1px}
+.conf.h{background:var(--hi);color:var(--hi-ink)}
+.conf.m{background:var(--mid);color:var(--mid-ink)}
+.conf.l{background:var(--lo);color:var(--lo-ink)}
+.rec{background:var(--blue-bg);color:var(--blue-ink);border-radius:12px;padding:10px 12px;margin-top:10px;font-size:15px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:flex-start}
+.seg{border:1px solid var(--line);background:var(--btn);color:var(--ink);border-radius:999px;padding:5px 14px;font:inherit;font-size:14px;cursor:pointer}
+.seg[aria-pressed="true"]{background:var(--btn-on);color:var(--btn-on-ink);border-color:var(--btn-on)}
+.ctrl textarea{flex:1 1 100%;min-height:38px;resize:none;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:var(--field);color:var(--ink);font:inherit;font-size:15px;padding:7px 10px;white-space:pre-wrap;word-break:break-word}
+.who{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:0 6px;margin-left:4px}
+figure{margin:12px 0 0;display:flex;gap:18px;align-items:flex-end;flex-wrap:wrap}
+figcaption{font-size:13px;color:var(--muted)}
+#replyBox{margin-top:40px}
+#replyOut{width:100%;min-height:250px;border:1px solid var(--line);border-radius:12px;background:var(--field);color:var(--ink);font:13.5px/1.6 ui-monospace,Menlo,monospace;padding:10px;white-space:pre-wrap;word-break:break-word}
+.hint{color:var(--muted);font-size:13px}
+#exportBtn{position:fixed;right:20px;bottom:20px;border:none;border-radius:16px;padding:14px 22px;background:var(--btn-on);color:var(--btn-on-ink);font:inherit;font-size:15px;font-weight:500;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+</style>
+</head>
+<body>
+<main>
+<h1>Alignment: "Why I went back to paper"</h1>
+<p class="sub">v1 · Example page · Based on your outline and voice note</p>
+
+<h2>1. What you've done (facts)</h2>
+<div class="card facts">
+<ul>
+<li>You sent a 9-line outline and a 2-minute voice note.</li>
+<li>Already decided: it's a <b>blog post</b>, about <b>1,200 words</b>, published on your own site.</li>
+<li>You marked the title as <b>TBD</b> and wrote "reader?" next to the intro.</li>
+</ul>
+</div>
+
+<h2>2. How I read it</h2>
+
+<div class="item" data-q="Main point">
+<div class="src">You: "it's not about paper being better — apps made me feel busy, not done"</div>
+<div><b>The post is about the feeling of being done, not about paper vs. apps.</b> Paper is the example, not the hero. You'll get a post that never turns into a product comparison. <span class="conf m">medium</span></div>
+</div>
+
+<div class="item" data-q="Reader">
+<div class="src">(not in the outline, I'm guessing from "reader?")</div>
+<div><b>Readers are people who've tried 3+ to-do apps and still feel behind.</b> Not productivity nerds looking for a setup tour. <span class="conf l">low</span></div>
+</div>
+
+<div class="item" data-q="I'm sure about these">
+<div><b>I'm sure about these. Mark Wrong and name the line if one is off.</b> <span class="conf h">high</span></div>
+<ul>
+<li>Open with the Sunday-night list of 47 tasks from your voice note.</li>
+<li>Keep the three reasons in your order: friction, guilt, the "done" feeling.</li>
+<li>End with your one-page daily sheet, not a call to buy anything.</li>
+</ul>
+</div>
+
+<div class="item" data-q="Reasons list">
+<div class="src">You: "friction, guilt, … etc."</div>
+<div><b>You started a list, so here are more candidates.</b> Pick any, or none: <i>notifications that nag</i>, <i>endless re-sorting</i>, <i>no natural end of the day</i>, <i>sync anxiety</i>. <span class="conf m">medium</span></div>
+</div>
+
+<h2>3. Your call</h2>
+
+<div class="item" data-q="Title">
+<div><b>The title is still TBD.</b> Here is one direction that keeps your main point.</div>
+<div class="rec"><b>Recommendation:</b> "My to-do app made me busy. Paper made me done." <b>Reason:</b> it states your main point and the contrast in one line. <span class="conf m">medium</span></div>
+</div>
+
+<div class="item" data-q="Hero image">
+<div><b>My proposal:</b> a wide header image showing the 47-task list next to the one-page sheet.</div>
+<figure aria-label="Sketch: left, long cluttered list; right, short clean sheet">
+<svg width="300" height="120" viewBox="0 0 300 120" role="img">
+  <rect x="2" y="2" width="136" height="116" rx="10" fill="none" stroke="var(--sketch)" stroke-width="2"/>
+  <g stroke="var(--sketch)" stroke-width="3" stroke-linecap="round">
+    <line x1="16" y1="16" x2="120" y2="16"/><line x1="16" y1="26" x2="104" y2="26"/><line x1="16" y1="36" x2="124" y2="36"/><line x1="16" y1="46" x2="96" y2="46"/><line x1="16" y1="56" x2="118" y2="56"/><line x1="16" y1="66" x2="108" y2="66"/><line x1="16" y1="76" x2="122" y2="76"/><line x1="16" y1="86" x2="90" y2="86"/><line x1="16" y1="96" x2="114" y2="96"/><line x1="16" y1="106" x2="100" y2="106"/>
+  </g>
+  <rect x="162" y="2" width="136" height="116" rx="10" fill="none" stroke="var(--accent)" stroke-width="2"/>
+  <g stroke="var(--accent)" stroke-width="3" stroke-linecap="round">
+    <line x1="178" y1="34" x2="270" y2="34"/><line x1="178" y1="58" x2="258" y2="58"/><line x1="178" y1="82" x2="250" y2="82"/>
+  </g>
+</svg>
+<figcaption>47 tasks → 3 things today</figcaption>
+</figure>
+<div class="rec"><b>Recommendation:</b> use it. <b>Reason:</b> it shows the post's point before anyone reads a word. <span class="conf l">low</span></div>
+</div>
+
+<h2>4. What happens next</h2>
+<div class="item" data-q="Plan">
+<ol style="margin:0;padding-left:22px">
+<li>You answer this page and paste the reply back. <span class="who">you</span></li>
+<li>I write the full draft, marking anything I added beyond your outline. <span class="who">agent</span></li>
+<li>You read it once and leave comments. <span class="who">you</span></li>
+</ol>
+</div>
+
+<h2>5. Easier next time</h2>
+<div class="item" data-q="Rule: reader line" data-kind="rule">
+<div><b>Put one line at the top of every outline: "For: …".</b> It would have removed this page's only low-confidence card.</div>
+</div>
+
+<section id="replyBox">
+<h2>Your reply (auto-generated)</h2>
+<p class="hint">Select all and copy if the button fails</p>
+<textarea id="replyOut" readonly></textarea>
+</section>
+</main>
+
+<button id="exportBtn" type="button">Copy my reply</button>
+
+<script>
+const KEY='align-paper-post-v1'; // new KEY for every new version
+const ZH=(document.documentElement.lang||'').startsWith('zh');
+const T=ZH?{hdr:'【对齐回复】',read:['对','不对'],dec:['同意建议','有别的想法'],rule:['以后都这样','不用'],ph:'补一句（可选）',dph:'你的决定或想法',none:'未回复',sep:'：',dot:'。',copy:'复制我的回复',ok:'已复制 ✓',fail:'复制被拦截：请在下方文本框里全选复制'}
+ :{hdr:'[Alignment reply]',read:['Right','Wrong'],dec:['Agree','Other idea'],rule:['Always do this','No'],ph:'Add a note (optional)',dph:'Your decision or idea',none:'no answer',sep:': ',dot:'. ',copy:'Copy my reply',ok:'Copied ✓',fail:'Copy blocked: select all in the box below'};
+let S={};try{S=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){S={}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const kindOf=it=>it.dataset.kind||(it.querySelector('.rec')?'dec':'read');
+document.querySelectorAll('.item').forEach(it=>{
+  const q=it.dataset.q,k=kindOf(it),st=S[q]||(S[q]={v:'',t:''});
+  const c=document.createElement('div');c.className='ctrl';
+  [['y',T[k][0]],['n',T[k][1]]].forEach(([v,l])=>{const b=document.createElement('button');b.type='button';b.className='seg '+v;b.textContent=l;
+    b.setAttribute('aria-pressed',String(st.v===v));
+    b.onclick=()=>{st.v=st.v===v?'':v;c.querySelectorAll('.seg').forEach(x=>x.setAttribute('aria-pressed',String(x===b&&st.v===v)));save()};c.append(b)});
+  const i=document.createElement('textarea');i.rows=1;i.value=st.t;i.placeholder=k==='read'?T.ph:T.dph;
+  const fit=()=>{i.style.height='auto';i.style.height=i.scrollHeight+'px'};
+  i.oninput=()=>{st.t=i.value;save();fit()};c.append(i);it.append(c);requestAnimationFrame(fit);
+});
+function buildReply(){
+  const L=[T.hdr];
+  document.querySelectorAll('.item').forEach(it=>{const q=it.dataset.q,s=S[q]||{},k=kindOf(it);
+    const v=s.v==='y'?T[k][0]:s.v==='n'?T[k][1]:'';
+    L.push('- '+q+T.sep+(v&&s.t?v+T.dot+s.t:v||s.t||T.none))});
+  return L.join('\n');
+}
+const out=document.getElementById('replyOut'); // <textarea id="replyOut" readonly> at page bottom
+const refresh=()=>{out.value=buildReply()};
+document.addEventListener('click',()=>setTimeout(refresh,0));
+document.addEventListener('input',()=>setTimeout(refresh,0));
+refresh();
+const btn=document.getElementById('exportBtn');btn.textContent=T.copy;
+btn.onclick=async()=>{
+  refresh();let ok=false;
+  try{await navigator.clipboard.writeText(out.value);ok=true}catch(e){}
+  if(!ok){try{out.focus();out.select();ok=document.execCommand('copy')}catch(e){}}
+  out.scrollIntoView({block:'center'});out.focus();out.select();
+  btn.textContent=ok?T.ok:T.fail;
+  setTimeout(()=>btn.textContent=T.copy,3000);
+};
+</script>
+</body>
+</html>

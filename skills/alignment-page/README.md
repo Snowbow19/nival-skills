@@ -1,0 +1,248 @@
+<div align="center">
+
+# Alignment Page
+
+**Make your AI agent show you what it understood, before it writes a single word.**
+
+**先让 AI 说清楚它理解了什么，再让它动手。**
+
+[English](#english) · [中文](#中文)
+
+<img src="../../docs/images/alignment-page-hero.png" alt="An alignment page in light and dark mode" width="100%">
+
+![Agent Skill](https://img.shields.io/badge/Agent_Skill-SKILL.md-0b57d0?style=flat-square)
+![Works with](https://img.shields.io/badge/works_with-Claude_·_Codex_·_any_agent-1e8e3e?style=flat-square)
+![Output](https://img.shields.io/badge/output-one_HTML_page-f9ab00?style=flat-square)
+![Languages](https://img.shields.io/badge/page-English_·_中文-a142f4?style=flat-square)
+
+</div>
+
+---
+
+<a id="english"></a>
+
+## Why
+
+You hand your agent a rough outline: keywords, a few question marks, a "TBD". The *why* and the *for whom* are still in your head.
+
+The agent fills those gaps with its own guesses and starts writing. Three drafts later you realise it swapped your main point for its own.
+
+**Alignment Page adds one short step before any work starts:**
+
+```mermaid
+flowchart LR
+    A["Your draft<br/>or idea"] --> B["Agent gathers<br/>context"]
+    B --> C["One alignment<br/>page"]
+    C --> D{"You click<br/>Right / Wrong"}
+    D -- "paste reply back" --> E["Agent gets<br/>to work"]
+```
+
+You read one page, press a few buttons, paste the reply back, and the agent starts from what you actually meant.
+
+## What you get
+
+| | |
+|---|---|
+| 🧭 **Your words, quoted** | Every card quotes the exact line of your draft it is reading, so you can spot a misread in one glance. |
+| 🎯 **Confidence on every reading** | High / medium / low chips show where the agent is guessing. All the high-confidence items sit in one card, so you only answer once. |
+| 💡 **A recommendation for every open question** | No bare "what do you want?" questions. Each comes with a suggested answer and the reason behind it. |
+| 🖼️ **Pictures when words aren't enough** | Layouts, storyboards and before/after ideas are shown as small sketches, not paragraphs. |
+| 📋 **A reply that always gets back** | The copy button falls back gracefully, and a live text box at the bottom always holds your reply, even in previews that block the clipboard. |
+| 🌗 **Light and dark mode, no bugs** | One self-contained HTML file with tested JavaScript that works offline. |
+| 🔁 **Easier every time** | After a misread, the page suggests 1–3 standing rules ("default videos to 9:16"). Accept one and you're never asked again. |
+
+### Open questions come with a recommendation
+
+<img src="../../docs/images/alignment-page-decisions.png" alt="Section 3: open questions with recommendations" width="560">
+
+### Your answers become one reply to paste back
+
+<img src="../../docs/images/alignment-page-reply.png" alt="The auto-generated reply box" width="560">
+
+```text
+[Alignment reply]
+- Main point: Right
+- Reader: Close, but also people who never used apps at all.
+- Title: Agree
+- Rule: reader line: Always do this
+```
+
+## Install
+
+```sh
+git clone https://github.com/Snowbow19/nival-skills.git
+```
+
+Copy the whole `skills/alignment-page/` folder into your agent's skills folder. Keep `SKILL.md`, `references/` and `agents/` together.
+
+| Agent | Where it goes |
+|---|---|
+| **Claude Code** | `~/.claude/skills/alignment-page/` |
+| **Claude app** | Zip the `alignment-page` folder and upload it wherever your Claude app lets you add skills |
+| **Codex** | `~/.codex/skills/alignment-page/` (or `$CODEX_HOME/skills/`) |
+| **Any other agent** | Ask it to read `SKILL.md` and follow it |
+
+## Use
+
+Most of the time you don't need to ask: the skill kicks in when you hand over a draft or an idea. You can also call it directly:
+
+```text
+Use the alignment-page skill. Here's my outline for a post about going back to paper planners.
+Show me how you understood it before you write anything.
+```
+
+```text
+You misunderstood the video idea. Make an alignment page so we can sort it out.
+```
+
+Open the page, click **Right / Wrong** or **Agree / Other idea**, add a note where you want, press **Copy my reply**, and paste it back into the chat.
+
+See a full working page: [`references/example.html`](references/example.html) (download it and open it in your browser).
+
+## What's on the page
+
+| Section | What it does |
+|---|---|
+| **0. Where I got it wrong** | Only after a misread: what went wrong, in 2–3 sentences |
+| **1. What you've done** | Facts and decisions already made. Nothing to answer |
+| **2. How I read it** | The main point and reader first, then one card per uncertain reading |
+| **3. Your call** | Open questions and the agent's own proposals, each with a recommendation |
+| **4. What happens next** | One card with the plan and who does each step |
+| **5. Easier next time** | Optional standing rules you can accept with one click |
+
+## FAQ
+
+<details>
+<summary><b>Won't this slow me down?</b></summary>
+
+It adds one page, usually answered in 5–15 minutes. Pages that read the draft right went from page to first draft in about 10 minutes. Pages that skipped context gathering cost hours of rewrites, which is why the skill now gathers context and asks 1–3 short questions *before* it makes a page.
+</details>
+
+<details>
+<summary><b>Does it work in Chinese?</b></summary>
+
+Yes. The page follows your language. Chinese and English button labels are built in; for any other language, the agent translates one small label object in the script.
+</details>
+
+<details>
+<summary><b>Does it upload my data anywhere?</b></summary>
+
+No. The page is a single offline HTML file. Your answers are kept only in your browser's local storage and in the text you choose to paste back.
+</details>
+
+<details>
+<summary><b>When does it skip the page?</b></summary>
+
+For small edits whose intent is clear, and when only one detail is unclear mid-build. Then the agent asks one short question in chat instead.
+</details>
+
+---
+
+<a id="中文"></a>
+
+## 为什么需要它
+
+你交给 AI 一份很简略的草稿：几个关键词、几个问号、一个「待定」。**为什么写**、**写给谁**，其实都还在你脑子里。
+
+AI 会用自己的猜测把这些空白填上，直接开写。改到第三版你才发现，它早就把你的主旨换成了它自己的。
+
+**对齐页 (Alignment Page) 在动手之前只加一步：**
+
+```mermaid
+flowchart LR
+    A["你的草稿<br/>或想法"] --> B["AI 先收集<br/>背景"]
+    B --> C["一份<br/>对齐页"]
+    C --> D{"你点<br/>对 / 不对"}
+    D -- "回复贴回聊天" --> E["AI 开始<br/>干活"]
+```
+
+你只看一页，点几个按钮，把回复贴回去，AI 就从你真正的意思出发。
+
+## 你会得到什么
+
+| | |
+|---|---|
+| 🧭 **引用你的原话** | 每张卡片都引用它正在理解的那一句草稿，读偏了一眼就能看出来。 |
+| 🎯 **每条理解都标把握** | 高 / 中 / 低 标签告诉你 AI 哪里是在猜。所有高把握的内容合成一张卡片，点一次就行。 |
+| 💡 **每个问题都附建议** | 不会只问「你想要什么」，每个问题都带一个建议答案和理由。 |
+| 🖼️ **该用图就用图** | 版式、分镜、前后对比这类内容，用小示意图展示，不写大段文字。 |
+| 📋 **回复一定拿得回来** | 复制按钮有备用方案；页面底部还有一个实时文本框，即使预览里剪贴板被拦截，也能手动全选复制。 |
+| 🌗 **浅色 / 深色模式，没有 bug** | 一个独立的 HTML 文件，脚本经过测试，离线也能用。 |
+| 🔁 **越用越省事** | 读偏之后，页面会建议 1–3 条长期规则（比如「以后视频默认 9:16」）。点一下采纳，以后就不再问。 |
+
+## 安装
+
+```sh
+git clone https://github.com/Snowbow19/nival-skills.git
+```
+
+把整个 `skills/alignment-page/` 文件夹复制到你所用 Agent 的技能目录，保持 `SKILL.md`、`references/` 和 `agents/` 在一起。
+
+| Agent | 放在哪里 |
+|---|---|
+| **Claude Code** | `~/.claude/skills/alignment-page/` |
+| **Claude 应用** | 把 `alignment-page` 文件夹压缩成 zip，在 Claude 应用里添加技能的地方上传 |
+| **Codex** | `~/.codex/skills/alignment-page/`（或 `$CODEX_HOME/skills/`） |
+| **其他 Agent** | 让它读 `SKILL.md` 并按照执行 |
+
+## 怎么用
+
+大多数时候你不用特意调用：你交出草稿或想法时，技能会自动生效。也可以直接说：
+
+```text
+用 alignment-page 技能。这是我一篇文章的提纲，讲我为什么回到纸质计划本。
+动笔之前，先给我看看你是怎么理解的。
+```
+
+```text
+你理解错了这期视频的想法，做一份对齐页，我们对一下。
+```
+
+打开页面，点 **对 / 不对** 或 **同意建议 / 我有别的想法**，需要的地方补一句，然后按 **复制我的回复**，贴回聊天里。
+
+完整示例页：[`references/example.html`](references/example.html)（下载后用浏览器打开）。
+
+## 页面上有什么
+
+| 部分 | 作用 |
+|---|---|
+| **0. 先说我错在哪** | 只在读偏之后出现：2–3 句说清哪里错了 |
+| **1. 你做了什么** | 事实和已经定下的事，不用回答 |
+| **2. 我是怎么理解的** | 先写主旨和读者，再给每条没把握的理解单独一张卡片 |
+| **3. 需要你判断的** | 待定问题和 AI 自己的提议，每条都附建议 |
+| **4. 我接下来要做什么** | 一张卡片，列出计划和每一步由谁做 |
+| **5. 下次更省事** | 选填的长期规则，点一下就能采纳 |
+
+## 常见问题
+
+<details>
+<summary><b>会不会拖慢进度？</b></summary>
+
+只多一页，通常 5–15 分钟就能回完。读对了的时候，从对齐页到第一版稿子大约 10 分钟。真正浪费时间的是没收集背景就做页面，返工可能要好几个小时，所以技能现在会先收集背景，必要时先在聊天里问 1–3 个短问题，再做页面。
+</details>
+
+<details>
+<summary><b>支持中文吗？</b></summary>
+
+支持。页面跟着你的语言走，内置中文和英文的按钮文字；其他语言由 AI 翻译脚本里一个很小的文字对象即可。
+</details>
+
+<details>
+<summary><b>会上传我的数据吗？</b></summary>
+
+不会。页面是一个离线的 HTML 文件，你的回答只保存在浏览器本地，以及你自己选择贴回去的文字里。
+</details>
+
+<details>
+<summary><b>什么时候不做对齐页？</b></summary>
+
+意图已经很清楚的小改动不做；做到一半只有一个细节不清楚时也不做，AI 会在聊天里问一个短问题。
+</details>
+
+---
+
+<div align="center">
+
+Made by [Nival](https://github.com/Snowbow19) · Part of [nival-skills](../../README.md)
+
+</div>

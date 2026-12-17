@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-17 — Alignment Page
+
+- Added `alignment-page`: the agent restates its understanding of a draft on one interactive HTML page, and the user confirms before any work starts.
+- Gathers context first and asks 1–3 short questions in chat when something is unknown.
+- Page follows the user's language, groups high-confidence readings, adds sketches where useful, and offers one-click standing rules.
+- Ships one tested script with a clipboard fallback, plus a full example page and a bilingual README.
+
 ## 2026-11-16
 
 - Published two standalone skills with separate worked examples.
