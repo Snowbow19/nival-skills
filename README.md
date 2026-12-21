@@ -20,7 +20,7 @@
 git clone https://github.com/Snowbow19/nival-skills.git
 ```
 
-将 `skills/` 下需要的完整文件夹放进所用 Agent 支持的技能目录，保留 `SKILL.md`、`references/` 和 `agents/` 的相对位置。
+将 `skills/` 下需要的完整文件夹放进所用 Agent 支持的技能目录，保留 `SKILL.md` 以及 `assets/`、`scripts/`、`references/`、`agents/` 等子目录的相对位置。
 
 Codex 的默认个人技能目录是 `~/.codex/skills/`。如果已经存在同名技能，先比较内容并备份，再决定是否替换。自定义了 `CODEX_HOME` 时，使用对应目录下的 `skills/`。
 
