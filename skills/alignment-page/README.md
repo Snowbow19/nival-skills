@@ -43,6 +43,7 @@ You read one page, press a few buttons, paste the reply back, and the agent star
 
 | | |
 |---|---|
+| 💬 **"What I think you mean" first** | The page opens with one or two sentences, in your voice, of what you really want and why. If that line is wrong, nothing else matters, so you see it first. |
 | 🧭 **Your words, quoted** | Every card quotes the exact line of your draft it is reading, so you can spot a misread in one glance. |
 | 🎯 **Confidence on every reading** | High / medium / low chips show where the agent is guessing. All the high-confidence items sit in one card, so you only answer once. |
 | 💡 **A recommendation for every open question** | No bare "what do you want?" questions. Each comes with a suggested answer and the reason behind it. |
@@ -50,6 +51,7 @@ You read one page, press a few buttons, paste the reply back, and the agent star
 | 📋 **A reply that always gets back** | The copy button falls back gracefully, and a live text box at the bottom always holds your reply, even in previews that block the clipboard. |
 | 🌗 **Light and dark mode, no bugs** | One self-contained HTML file with tested JavaScript that works offline. |
 | 🔁 **Easier every time** | After a misread, the page suggests 1–3 standing rules ("default videos to 9:16"). Accept one and you're never asked again. |
+| 🤖 **Same quality from any agent** | A fill-in template and a small checker (`scripts/check_page.py`, Python stdlib) ship with the skill, so Codex, Cursor or any other agent makes the same page instead of improvising one. |
 
 ### Open questions come with a recommendation
 
@@ -61,6 +63,7 @@ You read one page, press a few buttons, paste the reply back, and the agent star
 
 ```text
 [Alignment reply]
+- What I think you mean: Right
 - Main point: Right
 - Reader: Close, but also people who never used apps at all.
 - Title: Agree
@@ -73,7 +76,7 @@ You read one page, press a few buttons, paste the reply back, and the agent star
 git clone https://github.com/Snowbow19/nival-skills.git
 ```
 
-Copy the whole `skills/alignment-page/` folder into your agent's skills folder. Keep `SKILL.md`, `references/` and `agents/` together.
+Copy the whole `skills/alignment-page/` folder into your agent's skills folder. Keep `SKILL.md`, `assets/`, `scripts/`, `references/` and `agents/` together. `SKILL.md` alone also works: it contains the template and the checker.
 
 | Agent | Where it goes |
 |---|---|
@@ -162,6 +165,7 @@ flowchart LR
 
 | | |
 |---|---|
+| 💬 **先说「我猜你想说的是」** | 页面第一张卡片用你的口吻，一两句说出你真正想要什么、为什么。这句错了，后面都白搭，所以放在最前面。 |
 | 🧭 **引用你的原话** | 每张卡片都引用它正在理解的那一句草稿，读偏了一眼就能看出来。 |
 | 🎯 **每条理解都标把握** | 高 / 中 / 低 标签告诉你 AI 哪里是在猜。所有高把握的内容合成一张卡片，点一次就行。 |
 | 💡 **每个问题都附建议** | 不会只问「你想要什么」，每个问题都带一个建议答案和理由。 |
@@ -169,6 +173,7 @@ flowchart LR
 | 📋 **回复一定拿得回来** | 复制按钮有备用方案；页面底部还有一个实时文本框，即使预览里剪贴板被拦截，也能手动全选复制。 |
 | 🌗 **浅色 / 深色模式，没有 bug** | 一个独立的 HTML 文件，脚本经过测试，离线也能用。 |
 | 🔁 **越用越省事** | 读偏之后，页面会建议 1–3 条长期规则（比如「以后视频默认 9:16」）。点一下采纳，以后就不再问。 |
+| 🤖 **换哪个 Agent 都一样好** | 技能自带可直接填写的模板和一个小检查脚本（`scripts/check_page.py`，只用 Python 标准库），Codex、Cursor 等其他 Agent 也能做出同样的页面，而不是自己乱发挥。 |
 
 ## 安装
 
@@ -176,7 +181,7 @@ flowchart LR
 git clone https://github.com/Snowbow19/nival-skills.git
 ```
 
-把整个 `skills/alignment-page/` 文件夹复制到你所用 Agent 的技能目录，保持 `SKILL.md`、`references/` 和 `agents/` 在一起。
+把整个 `skills/alignment-page/` 文件夹复制到你所用 Agent 的技能目录，保持 `SKILL.md`、`assets/`、`scripts/`、`references/` 和 `agents/` 在一起。只有 `SKILL.md` 也能用：模板和检查脚本都写在里面。
 
 | Agent | 放在哪里 |
 |---|---|
@@ -243,6 +248,6 @@ git clone https://github.com/Snowbow19/nival-skills.git
 
 <div align="center">
 
-Made by [Nival](https://github.com/Snowbow19) · Part of [nival-skills](../../README.md)
+Made by [Nival](https://github.com/Snowbow19) · Part of [nival-skills](../../README.md) · [MIT License](LICENSE)
 
 </div>

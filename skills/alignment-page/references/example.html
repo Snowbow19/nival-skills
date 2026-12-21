@@ -36,6 +36,8 @@ h2{font-size:19px;font-weight:500;margin:40px 0 12px}
 .conf.h{background:var(--hi);color:var(--hi-ink)}
 .conf.m{background:var(--mid);color:var(--mid-ink)}
 .conf.l{background:var(--lo);color:var(--lo-ink)}
+.guess{background:var(--blue-bg);border-color:var(--accent)}
+.guess .lead{font-size:18px}
 .rec{background:var(--blue-bg);color:var(--blue-ink);border-radius:12px;padding:10px 12px;margin-top:10px;font-size:15px}
 .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:flex-start}
 .seg{border:1px solid var(--line);background:var(--btn);color:var(--ink);border-radius:999px;padding:5px 14px;font:inherit;font-size:14px;cursor:pointer}
@@ -56,6 +58,9 @@ figcaption{font-size:13px;color:var(--muted)}
 <p class="sub">v1 · Example page · Based on your outline and voice note</p>
 
 <h2>1. What you've done (facts)</h2>
+<div class="item guess" data-q="What I think you mean">
+<div class="lead"><b>What I think you mean:</b> "I want readers who feel buried by their apps to see that the problem is never feeling done, not the tool, because that's what changed for me when I went back to paper." <span class="conf m">medium</span></div>
+</div>
 <div class="card facts">
 <ul>
 <li>You sent a 9-line outline and a 2-minute voice note.</li>
