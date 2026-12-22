@@ -100,6 +100,12 @@ You misunderstood the video idea. Make an alignment page so we can sort it out.
 
 Open the page, click **Right / Wrong** or **Agree / Other idea**, add a note where you want, press **Copy my reply**, and paste it back into the chat.
 
+**Running an agent from the command line with nobody watching?** Some agents stop with no page if they ask to run a command and nobody approves it. Add this line to your prompt:
+
+```text
+Nobody is here to approve commands. Use only your file reading and writing tools; do not run terminal commands.
+```
+
 See a full working page: [`references/example.html`](references/example.html) (download it and open it in your browser).
 
 ## What's on the page
@@ -203,7 +209,13 @@ git clone https://github.com/Snowbow19/nival-skills.git
 你理解错了这期视频的想法，做一份对齐页，我们对一下。
 ```
 
-打开页面，点 **对 / 不对** 或 **同意建议 / 我有别的想法**，需要的地方补一句，然后按 **复制我的回复**，贴回聊天里。
+打开页面，点 **对 / 不对** 或 **同意建议 / 有别的想法**，需要的地方补一句，然后按 **复制我的回复**，贴回聊天里。
+
+**在命令行里无人值守地运行 Agent？** 有些 Agent 想运行命令却没人批准时，会直接退出，不留下页面。在提示词里加上这一句：
+
+```text
+这次没有人在旁边批准命令，请只用读写文件的工具，不要运行终端命令。
+```
 
 完整示例页：[`references/example.html`](references/example.html)（下载后用浏览器打开）。
 
