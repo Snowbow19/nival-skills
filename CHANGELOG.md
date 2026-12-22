@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-22 — Alignment Page 2.0.1
+
+- Tested with two command-line agents on one sample draft. One made a correct page straight away. The other stopped with no page because it asked for a shell command and nobody was there to approve it; it made a correct page once the prompt told it to use file tools only.
+- New section on shell commands, with the one line to add to the prompt when you run an agent headless.
+- "Already decided" now holds only what the user wrote or confirmed for this piece. Inferences and rules from elsewhere go to section 2.
+- Section 2 cards must be answerable with Right / Wrong alone. Picking from a list belongs in section 3.
+- Numbers quoted from notes keep their source and limits.
+- The checker now fails a card with an empty or missing label.
+- The content rules and the checker change were added after the agent test and have not been re-tested with those agents.
+
 ## 2026-12-21 — Alignment Page 2.0.0
 
 - Written for any agent, not only Claude: a fill-in template (`assets/template.html`) and a stdlib checker (`scripts/check_page.py`) ship with the skill, and both are also inlined in `SKILL.md`, so it works as a single file.

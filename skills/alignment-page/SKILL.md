@@ -5,7 +5,7 @@ description: Before drafting from a user's draft, outline or idea, or after misr
 
 # Alignment page
 
-**Version 2.0.0.** Written for any coding or writing agent, not only one vendor's. "You" means the agent reading this; "the user" means the person whose draft it is. Everything you need is in this one file, including the full page template and a checker at the end. The same files also ship as `assets/template.html` and `scripts/check_page.py`.
+**Version 2.0.1.** Written for any coding or writing agent, not only one vendor's. "You" means the agent reading this; "the user" means the person whose draft it is. Everything you need is in this one file, including the full page template and a checker at the end. The same files also ship as `assets/template.html` and `scripts/check_page.py`.
 
 People often hand an agent a compressed draft: keywords, tags, question marks, "TBD". The *why* and *for whom* stay in their head. If you start working straight away, you fill those gaps with your own preferences and can quietly swap the user's main point for your own.
 
@@ -34,6 +34,17 @@ Pages made without the template went wrong on exactly these. A page that breaks 
 
 If you cannot read this file completely, or cannot see the template, stop and say so. Do not improvise a page from memory.
 
+## Shell commands can end your run
+
+Some command-line agents stop with no output when they ask for a shell command and nobody is there to approve it. In testing, one did this on a plain `ls`, before writing any page. So:
+
+- Read and write with your file tools (view file, list folder, write file), not with shell commands such as `ls`, `cat`, `cp` or `python3`.
+- Write the complete page file before you try any shell command.
+- If you were started with a single prompt (headless) and don't know that commands are allowed, run none. Use the hand check in "Check before sending" and tell the user the checker and browser checks were not run.
+- Never ask for, or switch on, a mode that skips permissions.
+
+This file can be read too late to prevent the first command. Whoever starts an agent headless should add this line to the prompt itself: "Nobody is here to approve commands. Use only your file reading and writing tools; do not run terminal commands."
+
 ## When to use
 
 - The user hands over a new draft, outline, voice transcript, idea, or a review result that needs decisions, before any work.
@@ -47,7 +58,7 @@ Skip it for small edits whose intent is clear. When one word or detail is unclea
 
 Most failed alignment comes from guessing context, not from the page itself. Before writing any card:
 
-1. Read whatever notes or memory the environment keeps for this piece or project (memory, `AGENTS.md`, `CLAUDE.md`, the piece's README). Decisions found there go into section 1 as facts.
+1. Read whatever notes or memory the environment keeps for this piece or project (memory, `AGENTS.md`, `CLAUDE.md`, the piece's README). Decisions the user confirmed for this piece go into section 1 as facts. Standing rules and decisions from other pieces go into section 2 as cards to confirm.
 2. Find and read every skill, file, tool or earlier page the user names. Never guess what a name means. If you can't find it, ask.
 3. Check whether the piece is part of a series, and which part. Don't assume.
 4. Ask whether the user already has a sketch, table or rough draft. If so, the page aligns to it.
@@ -62,13 +73,15 @@ Copy the template into `<piece folder>/alignment-vN.html`. Fill it section by se
 
 **1. What you've done (facts)**
 - First card: "What I think you mean" (`data-q="What I think you mean"`, class `item guess`; on a Chinese page `data-q="我猜你想说的是"`). The most important line on the page. Say the outcome the user wants and why, in their voice, in at most two sentences, with a confidence chip. Example: *"What I think you mean: I want the alignment pages other agents make to be as easy to read and answer as the best ones I've seen, because I'm about to hand this skill to all of them."*
-- Then one plain card (class `card`, no buttons): what the user gave you, and everything already decided for this piece ("Already decided (not reopened)").
+- Then one plain card (class `card`, no buttons): what the user gave you, and everything already decided for this piece ("Already decided (not reopened)"). List only what the user wrote in this draft or confirmed for this piece. Anything you inferred, or found in another piece or a general rule, is a section 2 card, not a fact.
 
 **2. How I read it**
 - First reading card: the main point or goal, and the reader or user, even when the draft never states the reader.
 - Then ONE grouped card "I'm sure about these" with all high-confidence readings as a list, one pair of buttons.
 - Then one card per medium / low reading, each with `.src` (the user's exact words) and `.me` (bold one-line takeaway, then your reading, then the chip).
 - Then decisions found in other conversations or projects, each as a card such as "In X you chose Y. Same this time?". They are not facts yet.
+
+Every section 2 card must make sense when answered with only Right or Wrong. If the user has to pick from a list (such as extra candidates you brainstormed), make it a section 3 card with a recommendation.
 
 **3. Your call**: every open or "TBD" item, every guess about reader, platform or format, every conflict with the user's earlier decisions, and your own proposals. One question per card. Each card has a `.rec` box: "Recommendation: … Reason: …". If there are options, name them A / B / C in one line each and recommend one.
 
@@ -81,6 +94,7 @@ Copy the template into `<piece folder>/alignment-vN.html`. Fill it section by se
 - **Write from the user's side:** what they will get and what changes for them ("you'll get…"), not your steps.
 - **Open every card with a bold one-line takeaway.** Bold only the few words they must not miss.
 - **Confidence:** high = evidence in the draft or earlier decisions; medium = reasonable guess; low = guessing. Write "I don't know" when you don't.
+- **Check facts against their source.** When you cite a number or a finding from the user's notes, name the file and keep its limits: a result measured on one platform says nothing about another.
 - **Say what you cannot do or verify** (accounts you don't have, tools you can't run) and who should do it.
 - When the draft has a list the user only started ("A, B, etc."), brainstorm more candidates.
 - When a point is visual (layout, storyboard, flow, before/after, a frame), show it: inline SVG, or an image as base64 or a file next to the page, not a paragraph.
@@ -98,9 +112,9 @@ A complete page that passes the checker is in `references/example.html`.
 
 ## Check before sending
 
-1. If Python 3 is available, run `python3 scripts/check_page.py alignment-vN.html [alignment-v(N-1).html]` (or save the checker at the end of this file next to the page). Fix every FAIL. Treat WARN as a prompt to look again.
+1. If you may run shell commands and Python 3 is available, run `python3 scripts/check_page.py alignment-vN.html [alignment-v(N-1).html]` (or save the checker at the end of this file next to the page). Fix every FAIL. Treat WARN as a prompt to look again.
 2. If you can run a browser (Playwright, headless Chrome), render the page in light and dark mode and look at both, then press one button per card kind and check that the reply box at the bottom shows the matching line. If you cannot, say so in your message.
-3. Without Python, check by hand: no `⟦` left; first card is "What I think you mean"; sections 1–4 present; every section 2 card has a quote and a chip; every section 3 card has a `.rec`; the KEY is new.
+3. If you cannot run commands, reread the page file and check by hand: no `⟦` left; first card is "What I think you mean"; sections 1–4 present; every section 2 card has a quote and a chip; every section 3 card has a `.rec`; every card has a short, unique `data-q`; the KEY is new.
 
 ## Step 3: hand it over
 
@@ -333,7 +347,9 @@ def main():
         want='我猜你想说的是' if zh else 'What I think you mean'
         if first['q']!=want: F(f'first card must be data-q="{want}" (section 1 guess card)')
         qs=[it['q'] for it in p.items]
-        dup={q for q in qs if qs.count(q)>1}
+        empty=sum(not (q or '').strip() for q in qs)
+        if empty: F(f'{empty} card(s) with an empty or missing data-q label')
+        dup={q for q in qs if (q or '').strip() and qs.count(q)>1}
         if dup: F(f'duplicate data-q labels: {sorted(dup)}')
         sec_of=lambda it: heads[it['sec']-1][:1] if it['sec'] else ''
         s2=[it for it in p.items if sec_of(it)=='2']

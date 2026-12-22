@@ -56,7 +56,9 @@ def main():
         want='我猜你想说的是' if zh else 'What I think you mean'
         if first['q']!=want: F(f'first card must be data-q="{want}" (section 1 guess card)')
         qs=[it['q'] for it in p.items]
-        dup={q for q in qs if qs.count(q)>1}
+        empty=sum(not (q or '').strip() for q in qs)
+        if empty: F(f'{empty} card(s) with an empty or missing data-q label')
+        dup={q for q in qs if (q or '').strip() and qs.count(q)>1}
         if dup: F(f'duplicate data-q labels: {sorted(dup)}')
         sec_of=lambda it: heads[it['sec']-1][:1] if it['sec'] else ''
         s2=[it for it in p.items if sec_of(it)=='2']
