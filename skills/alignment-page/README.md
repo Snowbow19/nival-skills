@@ -8,7 +8,7 @@
 
 [English](#english) · [中文](#中文)
 
-<a href="../../docs/images/alignment-page-demo.mp4"><img src="../../docs/images/alignment-page-demo.gif" alt="28-second demo: a rough draft, the alignment page, Right / Wrong, then work starts" width="100%"></a>
+<a href="../../docs/images/alignment-page-demo.mp4"><img src="../../docs/images/alignment-page-demo.gif" alt="28-second demo: stuck on a prompt, the alignment page, Right / Wrong, then the work gets done" width="100%"></a>
 
 <b><a href="../../docs/images/alignment-page-demo.mp4">▶ Watch with sound (MP4)</a> · <a href="../../docs/images/alignment-page-demo.mp4">有声版</a></b><br><sub>The preview above is a silent GIF · 上面是无声预览</sub>
 

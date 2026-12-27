@@ -2,7 +2,7 @@
 
 ## 2026-12-27 — Demo with sound, new ending, Chinese screenshots
 
-- The demo video now has a voiceover and a soft music bed (ElevenLabs), and a new ending that grows out of the last desk scene instead of cutting to a white card. The README links the MP4 with sound; the GIF stays a silent preview.
+- The demo video now opens on someone stuck at an empty chat box and ends with the work done and checked off, has a voiceover and a soft music bed (ElevenLabs), and ends on a title over the last scene instead of a white card. Captions and voiceover written with Gemini Neon. The README links the MP4 with sound; the GIF stays a silent preview.
 - Added `references/example-zh.html`, a Chinese version of the example page, and Chinese screenshots for the README's Chinese section.
 
 ## 2026-12-27 — Alignment Page README and demo video
