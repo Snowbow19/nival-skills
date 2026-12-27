@@ -8,12 +8,16 @@
 
 [English](#english) · [中文](#中文)
 
-<img src="../../docs/images/alignment-page-hero.png" alt="An alignment page in light and dark mode" width="100%">
+<a href="../../docs/images/alignment-page-demo.mp4"><img src="../../docs/images/alignment-page-demo.gif" alt="25-second demo: a rough draft, the alignment page, Right / Wrong, then work starts" width="100%"></a>
+
+<sub>25-second demo · <a href="../../docs/images/alignment-page-demo.mp4">MP4 with sharper text</a> · 25 秒演示</sub>
 
 ![Agent Skill](https://img.shields.io/badge/Agent_Skill-SKILL.md-0b57d0?style=flat-square)
 ![Works with](https://img.shields.io/badge/works_with-Claude_·_Codex_·_any_agent-1e8e3e?style=flat-square)
 ![Output](https://img.shields.io/badge/output-one_HTML_page-f9ab00?style=flat-square)
 ![Languages](https://img.shields.io/badge/page-English_·_中文-a142f4?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.0.1-5f6368?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-5f6368?style=flat-square)
 
 </div>
 
@@ -41,6 +45,10 @@ You read one page, press a few buttons, paste the reply back, and the agent star
 
 ## What you get
 
+<img src="../../docs/images/alignment-page-hero.png" alt="The top of an alignment page in light and dark mode, opening with the 'What I think you mean' card" width="100%">
+
+The page opens with the one line that matters most: what the agent thinks you actually want, in your voice. If that's wrong, you say so before anything else happens.
+
 | | |
 |---|---|
 | 💬 **"What I think you mean" first** | The page opens with one or two sentences, in your voice, of what you really want and why. If that line is wrong, nothing else matters, so you see it first. |
@@ -65,7 +73,7 @@ You read one page, press a few buttons, paste the reply back, and the agent star
 [Alignment reply]
 - What I think you mean: Right
 - Main point: Right
-- Reader: Close, but also people who never used apps at all.
+- Reader: Wrong. Close, but also people who never used apps at all.
 - Title: Agree
 - Rule: reader line: Always do this
 ```
@@ -113,7 +121,7 @@ See a full working page: [`references/example.html`](references/example.html) (d
 | Section | What it does |
 |---|---|
 | **0. Where I got it wrong** | Only after a misread: what went wrong, in 2–3 sentences |
-| **1. What you've done** | Facts and decisions already made. Nothing to answer |
+| **1. What you've done** | Opens with **"What I think you mean"** (your intent, in your voice, Right / Wrong), then the facts and decisions already made |
 | **2. How I read it** | The main point and reader first, then one card per uncertain reading |
 | **3. Your call** | Open questions and the agent's own proposals, each with a recommendation |
 | **4. What happens next** | One card with the plan and who does each step |
@@ -168,6 +176,10 @@ flowchart LR
 你只看一页，点几个按钮，把回复贴回去，AI 就从你真正的意思出发。
 
 ## 你会得到什么
+
+<img src="../../docs/images/alignment-page-hero.png" alt="对齐页顶部的浅色和深色模式，第一张卡片是「我猜你想说的是」" width="100%">
+
+页面第一句就是最要紧的那句：AI 觉得你真正想要什么，用你的口吻写出来。这句不对，你马上就能说，后面的事都不会跑偏。
 
 | | |
 |---|---|
@@ -224,7 +236,7 @@ git clone https://github.com/Snowbow19/nival-skills.git
 | 部分 | 作用 |
 |---|---|
 | **0. 先说我错在哪** | 只在读偏之后出现：2–3 句说清哪里错了 |
-| **1. 你做了什么** | 事实和已经定下的事，不用回答 |
+| **1. 你做了什么** | 先是 **「我猜你想说的是」**（用你的口吻说出你的意图，点对 / 不对），再列事实和已经定下的事 |
 | **2. 我是怎么理解的** | 先写主旨和读者，再给每条没把握的理解单独一张卡片 |
 | **3. 需要你判断的** | 待定问题和 AI 自己的提议，每条都附建议 |
 | **4. 我接下来要做什么** | 一张卡片，列出计划和每一步由谁做 |
@@ -259,6 +271,8 @@ git clone https://github.com/Snowbow19/nival-skills.git
 ---
 
 <div align="center">
+
+Demo video: desk scenes made with Google Flow, page footage recorded from [`references/example.html`](references/example.html).
 
 Made by [Nival](https://github.com/Snowbow19) · Part of [nival-skills](../../README.md) · [MIT License](LICENSE)
 
