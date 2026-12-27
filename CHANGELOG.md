@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-27 — Alignment Page README and demo video
+
+- Added a 25-second demo (`docs/images/alignment-page-demo.gif`, linked MP4) at the top of the alignment-page README. Desk scenes are from Google Flow; page footage is a real recording of `references/example.html`.
+- New screenshots show the 2.0 page, including the "What I think you mean" card.
+- Version and licence badges; section tables mention the new first card.
+
 ## 2026-12-22 — Alignment Page 2.0.1
 
 - Tested with two command-line agents on one sample draft. One made a correct page straight away. The other stopped with no page because it asked for a shell command and nobody was there to approve it; it made a correct page once the prompt told it to use file tools only.
