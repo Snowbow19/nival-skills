@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-27 — Demo with sound, new ending, Chinese screenshots
+
+- The demo video now opens on someone stuck at an empty chat box and ends with the work done and checked off, has a voiceover and a soft music bed (ElevenLabs), and ends on a title over the last scene instead of a white card. Captions and voiceover written with Gemini Neon. The README links the MP4 with sound; the GIF stays a silent preview.
+- Added `references/example-zh.html`, a Chinese version of the example page, and Chinese screenshots for the README's Chinese section.
+
 ## 2026-12-27 — Alignment Page README and demo video
 
 - Added a 25-second demo (`docs/images/alignment-page-demo.gif`, linked MP4) at the top of the alignment-page README. Desk scenes are from Google Flow; page footage is a real recording of `references/example.html`.

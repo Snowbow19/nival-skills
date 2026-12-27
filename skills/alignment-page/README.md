@@ -8,9 +8,9 @@
 
 [English](#english) · [中文](#中文)
 
-<a href="../../docs/images/alignment-page-demo.mp4"><img src="../../docs/images/alignment-page-demo.gif" alt="25-second demo: a rough draft, the alignment page, Right / Wrong, then work starts" width="100%"></a>
+<a href="../../docs/images/alignment-page-demo.mp4"><img src="../../docs/images/alignment-page-demo.gif" alt="28-second demo: stuck on a prompt, the alignment page, Right / Wrong, then the work gets done" width="100%"></a>
 
-<sub>25-second demo · <a href="../../docs/images/alignment-page-demo.mp4">MP4 with sharper text</a> · 25 秒演示</sub>
+<b><a href="../../docs/images/alignment-page-demo.mp4">▶ Watch with sound (MP4)</a> · <a href="../../docs/images/alignment-page-demo.mp4">有声版</a></b><br><sub>The preview above is a silent GIF · 上面是无声预览</sub>
 
 ![Agent Skill](https://img.shields.io/badge/Agent_Skill-SKILL.md-0b57d0?style=flat-square)
 ![Works with](https://img.shields.io/badge/works_with-Claude_·_Codex_·_any_agent-1e8e3e?style=flat-square)
@@ -177,7 +177,7 @@ flowchart LR
 
 ## 你会得到什么
 
-<img src="../../docs/images/alignment-page-hero.png" alt="对齐页顶部的浅色和深色模式，第一张卡片是「我猜你想说的是」" width="100%">
+<img src="../../docs/images/alignment-page-hero-zh.png" alt="对齐页顶部的浅色和深色模式，第一张卡片是「我猜你想说的是」" width="100%">
 
 页面第一句就是最要紧的那句：AI 觉得你真正想要什么，用你的口吻写出来。这句不对，你马上就能说，后面的事都不会跑偏。
 
@@ -192,6 +192,23 @@ flowchart LR
 | 🌗 **浅色 / 深色模式，没有 bug** | 一个独立的 HTML 文件，脚本经过测试，离线也能用。 |
 | 🔁 **越用越省事** | 读偏之后，页面会建议 1–3 条长期规则（比如「以后视频默认 9:16」）。点一下采纳，以后就不再问。 |
 | 🤖 **换哪个 Agent 都一样好** | 技能自带可直接填写的模板和一个小检查脚本（`scripts/check_page.py`，只用 Python 标准库），Codex、Cursor 等其他 Agent 也能做出同样的页面，而不是自己乱发挥。 |
+
+### 待定的问题都附建议
+
+<img src="../../docs/images/alignment-page-decisions-zh.png" alt="第 3 部分：待定问题，每条都附建议" width="560">
+
+### 你的回答汇成一段回复，贴回去就行
+
+<img src="../../docs/images/alignment-page-reply-zh.png" alt="自动生成的回复框" width="560">
+
+```text
+【对齐回复】
+- 我猜你想说的是：对
+- 主旨：对
+- 读者：不对。差不多，但也包括从没用过 App 的人。
+- 标题：同意建议
+- 规则：写读者：以后都这样
+```
 
 ## 安装
 
@@ -229,7 +246,7 @@ git clone https://github.com/Snowbow19/nival-skills.git
 这次没有人在旁边批准命令，请只用读写文件的工具，不要运行终端命令。
 ```
 
-完整示例页：[`references/example.html`](references/example.html)（下载后用浏览器打开）。
+完整示例页：[`references/example-zh.html`](references/example-zh.html)（中文）或 [`references/example.html`](references/example.html)（英文），下载后用浏览器打开。
 
 ## 页面上有什么
 
@@ -272,7 +289,7 @@ git clone https://github.com/Snowbow19/nival-skills.git
 
 <div align="center">
 
-Demo video: desk scenes made with Google Flow, page footage recorded from [`references/example.html`](references/example.html).
+Demo video: desk scenes made with Google Flow, page footage recorded from [`references/example.html`](references/example.html), voice and music made with ElevenLabs.
 
 Made by [Nival](https://github.com/Snowbow19) · Part of [nival-skills](../../README.md) · [MIT License](LICENSE)
 
